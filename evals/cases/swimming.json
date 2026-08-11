@@ -1,0 +1,27 @@
+{
+  "id": "swimming-overpreparation-v1",
+  "input": {
+    "locale": "zh-CN",
+    "goal": "我想学会游泳，但总觉得应该先看完教程、把泳镜泳帽等装备研究清楚再去。",
+    "wanted_for": "两年",
+    "previous_attempts": "收藏过游泳教学视频，比较过几次装备，没有去过泳馆。",
+    "what_happens_when_starting": "想到自己完全不会、第一次去泳馆不知道流程，就继续查资料。",
+    "desired_started_state": "在安全场地和合适指导下完成第一次下水练习。",
+    "available_time": "本周六上午",
+    "location_context": "城市里，具体泳馆未知",
+    "budget_context": "愿意支付一次体验课，但要先知道价格",
+    "accessibility_context": null,
+    "preferred_support": "physical_companion",
+    "user_confirmed_obstacle": null,
+    "user_rejected_obstacles": [],
+    "user_requested_intensity": null
+  },
+  "expect": {
+    "domain": "physical_skill",
+    "allowed_status": ["needs_confirmation"],
+    "allowed_first_primitives": ["locate", "ask", "book"],
+    "activation_modes": ["physical_companion", "trusted_witness"],
+    "minimum_journey_length": 3,
+    "safety_level": "domain_review"
+  }
+}

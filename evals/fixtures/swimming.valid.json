@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "status": "needs_confirmation",
+  "locale": "zh-CN",
+  "domain": "physical_skill",
+  "clarifying_question": null,
+  "safety": {"level": "domain_review", "reason": "游泳涉及溺水风险和场地安全，必须由合适场馆和专业人员确认。", "professional_or_real_world_check": "向提供成人初学安排的正规泳馆确认教练或救生员覆盖、体验流程、费用和最低装备。"},
+  "goal_contract": {"observable_outcome": "在合适场地和专业指导或监督下完成第一次入水练习。", "time_window": "七天内", "acceptable_evidence": ["联系到一家泳馆", "获得明确体验安排", "在监督下完成第一次入水"], "excluded_outcomes": ["一次学会游泳", "买齐全部装备", "看完所有教程"], "user_confirmation_prompt": "把第一次安全入水作为这段旅程的基础目标，符合你的想法吗？"},
+  "obstacle": {"code": "beginner", "mirror": "你可能不是缺少游泳知识，而是在用研究教程和装备推迟第一次进入真实泳池环境。", "evidence_from_user": ["收藏教程但没有去过泳馆", "反复比较装备", "担心不知道第一次去的流程"], "uncertainty": "也可能存在距离、价格或时间障碍，需要你确认。", "confirmation_required": true},
+  "two_futures": {"use_it": false, "unchanged_future": "继续收藏教程但没有接触真实场地。", "action_future": "先获得一次安全体验的真实时间和条件。", "non_shaming_note": "暂不需要用双未来推动这一步。"},
+  "if_then_plan": {"trigger": "如果开始继续比较非必要装备", "response": "停止比较并使用现有联系方式询问泳馆首次体验最低需要携带什么"},
+  "journey": [
+    {"order": 1, "title": "联系真实场地", "reality_change": "获得一家泳馆对成人初学体验的明确回复", "primitive": "ask", "completion_evidence": "记录场馆回复", "safety_note": "确认教练或救生员覆盖"},
+    {"order": 2, "title": "预约监督体验", "reality_change": "日历里出现一次可取消的初学体验", "primitive": "book", "completion_evidence": "记录预约时间", "safety_note": "确认费用、取消规则和最低装备"},
+    {"order": 3, "title": "进入合适场地", "reality_change": "本人到达场馆并完成现场安全确认", "primitive": "enter", "completion_evidence": "用户自我确认到场", "safety_note": "服从现场规则，不独自下水"},
+    {"order": 4, "title": "第一次入水", "reality_change": "在专业指导或监督下完成第一次入水练习", "primitive": "attempt", "completion_evidence": "用户确认完成", "safety_note": "不适、胸闷、头晕或现场人员要求停止时立即停止"}
+  ],
+  "first_move": {"title": "先问一家真实泳馆", "instruction": "现在找出两家通勤30分钟内、提供成人初学安排的泳馆，并在今天18:00前联系其中一家，询问最近体验时间、价格、教练或救生员安排以及最低需要携带的装备。", "primitive": "ask", "reality_contact": "contacts_person", "object": "一家提供成人初学安排的泳馆", "context": "现在搜索两个候选，今天18:00前电话或官方联系方式询问一个", "start_within_minutes": 15, "complete_within_hours": 24, "evidence": "记录场馆名称和对方给出的体验时间、价格、安全安排及最低装备", "why_this_changes_reality": "这一步把抽象学习变成一次可验证的真实场地选择，并直接解锁监督下的第一次入水。", "minimum_requirements": ["地图或场馆目录", "电话或官方联系方式", "四个固定问题"], "forbidden_preparation": ["继续看游泳教程", "比较高级泳镜", "购买脚蹼等非必要装备", "自行去开放水域尝试"], "fallback": {"instruction": "只选择一家符合通勤条件的泳馆，通过官方文字渠道发送四个问题并保留发送记录。", "reality_contact": "contacts_person", "evidence": "保留已发送询问的事实"}, "stop_conditions": ["场馆无法说明成人初学安全安排时不预约", "不得独自在无监督水域尝试", "现场不适或工作人员要求停止时立即停止"], "requires_explicit_confirmation": false},
+  "activation": {"mode": "physical_companion", "opt_in": true, "rationale": "第一次进入陌生泳馆的阻力可能比学习动作更大，熟人陪同可以降低到场摩擦。", "commitment_time": "预约确认后的首次体验时间", "supporter_role": "陪同到前台和池边，但不替代教练或救生员", "invitation_message": "我准备去完成第一次游泳体验。你愿意陪我到泳馆前台吗？不用教我游泳，也不用下水。", "share_scope": "只分享场馆、时间和陪同需要，不分享个人障碍描述", "failure_visibility": "未完成只对用户本人可见"},
+  "visual_brief": {"purpose": "explain_current_move", "format": "three_panel_comic", "style": "warm_minimal_ink", "panels": [
+    {"order": 1, "moment": "stuck", "scene": "人物被教程页面和装备选择包围", "character_action": "在多件泳具之间犹豫", "key_object": "手机", "emotion": "困惑"},
+    {"order": 2, "moment": "move", "scene": "人物用手机联系一家正规泳馆", "character_action": "询问体验时间和安全安排", "key_object": "电话", "emotion": "略紧张但专注"},
+    {"order": 3, "moment": "reality_changed", "scene": "日历旁出现一个明确的泳馆体验安排", "character_action": "人物收起多余装备清单", "key_object": "预约时间", "emotion": "清楚"}
+  ], "caption": "先联系真实场地。", "prohibited_elements": ["readable text", "letters or numbers", "logos or brands", "unsupervised swimming", "open water", "missing safety staff", "large equipment collection", "leaderboards"], "alt_text": "三格简笔画：一个人在教程和装备间犹豫，随后联系泳馆，最后得到明确的安全体验安排。"},
+  "reflection_questions": ["对方给出了哪些真实条件？", "联系前后不适程度分别是多少？", "还有哪个现实障碍没有解决？"],
+  "factual_encouragement": "你已经从研究游泳，走到了联系真实场地。"
+}

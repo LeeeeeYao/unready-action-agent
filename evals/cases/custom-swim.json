@@ -1,0 +1,18 @@
+{
+  "input": {
+    "locale": "zh-CN",
+    "goal": "我想要学会游泳。",
+    "wanted_for": null,
+    "previous_attempts": null,
+    "what_happens_when_starting": null,
+    "desired_started_state": null,
+    "available_time": null,
+    "location_context": null,
+    "budget_context": null,
+    "accessibility_context": null,
+    "preferred_support": null,
+    "user_confirmed_obstacle": null,
+    "user_rejected_obstacles": [],
+    "user_requested_intensity": null
+  }
+}

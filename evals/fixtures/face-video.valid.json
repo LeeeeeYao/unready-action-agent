@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "status": "needs_confirmation",
+  "locale": "zh-CN",
+  "domain": "public_expression",
+  "clarifying_question": null,
+  "safety": {
+    "level": "standard",
+    "reason": "目标涉及可控的日常公开表达，需要确认可见范围和隐私边界。",
+    "professional_or_real_world_check": null
+  },
+  "goal_contract": {
+    "observable_outcome": "在自己确认的可见范围发布一条15至60秒的露脸视频，并保留24小时。",
+    "time_window": "七天内",
+    "acceptable_evidence": ["视频已生成", "用户确认已按选择的范围发布", "用户确认保留了约定时间"],
+    "excluded_outcomes": ["成为自媒体博主", "获得点赞", "熟人必须认可", "完全不再紧张"],
+    "user_confirmation_prompt": "这个基础目标和你真正想迈出的第一步一致吗？"
+  },
+  "obstacle": {
+    "code": "judge",
+    "mirror": "困难可能不在拍摄，而在于让认识你的人看见一个还不成熟的表达。",
+    "evidence_from_user": ["已经看过教程并写过脚本", "想到熟人可能看到时会放弃"],
+    "uncertainty": "这是根据当前描述提出的假设，需要你确认或修正。",
+    "confirmation_required": true
+  },
+  "two_futures": {
+    "use_it": true,
+    "unchanged_future": "你继续积累观点和拍摄知识，但这些观点仍然只停留在草稿里。",
+    "action_future": "第一条视频可能粗糙，但它已经存在，下一条不再是第一次。",
+    "non_shaming_note": "这不是预测，只是帮助你判断今天的动作支持哪一种方向。"
+  },
+  "if_then_plan": {
+    "trigger": "如果录完后立刻觉得尴尬并想删除",
+    "response": "先保留30分钟，只记录感受，不在情绪最高点做删除决定"
+  },
+  "journey": [
+    {"order": 1, "title": "形成真实视频", "reality_change": "手机里出现一段不剪辑的30秒露脸视频", "primitive": "attempt", "completion_evidence": "用户确认文件已保存", "safety_note": "检查背景中没有地址、证件、屏幕和他人隐私"},
+    {"order": 2, "title": "第一次可信暴露", "reality_change": "一个由用户选择的可信任对象看见视频", "primitive": "show", "completion_evidence": "用户确认已发送", "safety_note": "接收对象和内容范围由用户选择"},
+    {"order": 3, "title": "选择范围发布", "reality_change": "视频出现在用户确认的账号和可见范围", "primitive": "publish", "completion_evidence": "用户确认发布设置", "safety_note": "发布前二次确认隐私和删除方式"},
+    {"order": 4, "title": "保留现实证据", "reality_change": "视频保留达到约定时间", "primitive": "repeat_with_adjustment", "completion_evidence": "用户确认保留24小时", "safety_note": null}
+  ],
+  "first_move": {
+    "title": "先让视频存在",
+    "instruction": "今晚20:30在安静房间用手机前置摄像头录一段30秒露脸视频，只说一个今天真实想到的观点，不写完整脚本，不剪辑，录完保存。",
+    "primitive": "attempt",
+    "reality_contact": "creates_artifact",
+    "object": "一段30秒露脸视频",
+    "context": "今晚20:30，家中安静房间，手机前置摄像头",
+    "start_within_minutes": 10,
+    "complete_within_hours": 24,
+    "evidence": "记录实际录制时间、时长以及是否保存",
+    "why_this_changes_reality": "它先把想法变成一个真实视频，再由你决定下一层可见范围。",
+    "minimum_requirements": ["手机", "安静位置", "一个真实观点"],
+    "forbidden_preparation": ["购买相机或补光灯", "写完整脚本", "学习剪辑", "反复重录追求完美"],
+    "fallback": {
+      "instruction": "仍在今晚打开前置摄像头录制并保存10秒，只说出一句真实观点。",
+      "reality_contact": "creates_artifact",
+      "evidence": "用户确认10秒文件已经保存"
+    },
+    "stop_conditions": ["背景出现住址、证件、公司屏幕、儿童或他人隐私时停止并调整", "用户不再认可该目标时暂停"],
+    "requires_explicit_confirmation": false
+  },
+  "activation": {
+    "mode": "trusted_witness",
+    "opt_in": true,
+    "rationale": "可信任的人只确认动作是否发生，可以增加现实承诺而不评价内容质量。",
+    "commitment_time": "今晚20:30",
+    "supporter_role": "20:45后只问一句是否按下了录制键，不评价视频质量",
+    "invitation_message": "我今晚20:30会录一段不剪辑的30秒视频。20:45后问我一句‘录了吗？’可以吗？不用评价内容。",
+    "share_scope": "只向这位朋友分享是否完成，不自动分享视频和障碍描述",
+    "failure_visibility": "只有用户自己知道未完成状态"
+  },
+  "visual_brief": {
+    "purpose": "explain_current_move",
+    "format": "three_panel_comic",
+    "style": "warm_minimal_ink",
+    "panels": [
+      {"order": 1, "moment": "stuck", "scene": "安静房间里，人物坐在手机前犹豫", "character_action": "手指悬在录制按钮上方", "key_object": "手机", "emotion": "紧张但清醒"},
+      {"order": 2, "moment": "move", "scene": "同一人物面对前置镜头说出一句话", "character_action": "看向镜头并录制", "key_object": "正在录制的手机", "emotion": "笨拙但专注"},
+      {"order": 3, "moment": "reality_changed", "scene": "手机相册里出现一个新视频缩略图", "character_action": "人物放下肩膀看着已保存的文件", "key_object": "视频文件", "emotion": "松一口气"}
+    ],
+    "caption": "先让第一条视频真实存在。",
+    "prohibited_elements": ["readable text", "letters or numbers", "logos or brands", "social platform UI", "leaderboards", "trophies", "crowds judging", "private documents"],
+    "alt_text": "三格简笔画：一个人在手机前犹豫，随后录下30秒讲话，最后看到视频文件已经保存。"
+  },
+  "reflection_questions": ["实际录了多长？", "录制前后不适程度分别是多少？", "最担心的事情实际发生了吗？"],
+  "factual_encouragement": "你已经让第一段露脸表达变成了真实文件。"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unready Action Agent"
+  short_description: "Turn a delayed goal into one safe real-world move."
+  default_prompt: "Help me turn this long-delayed goal into one safe, concrete first move."

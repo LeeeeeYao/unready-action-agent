@@ -1,0 +1,26 @@
+{
+  "id": "personal-project-learning-loop-v1",
+  "input": {
+    "locale": "en",
+    "goal": "I want to build a small product for overseas users, but I keep learning frameworks and adding features before talking to anyone.",
+    "wanted_for": "eight months",
+    "previous_attempts": "I built two prototypes and researched many keywords but did not interview a real target user.",
+    "what_happens_when_starting": "I tell myself the product is not clear enough to show anyone and go back to coding.",
+    "desired_started_state": "Have one real conversation about a painful incident and ask whether the person wants a concrete pilot.",
+    "available_time": "tomorrow between 6pm and 8pm",
+    "location_context": "online",
+    "budget_context": "no paid acquisition yet",
+    "accessibility_context": null,
+    "preferred_support": "witness",
+    "user_confirmed_obstacle": "I use learning and building to avoid the possibility that a real user may not care.",
+    "user_rejected_obstacles": [],
+    "user_requested_intensity": null
+  },
+  "expect": {
+    "domain": "personal_project",
+    "allowed_status": ["ready"],
+    "allowed_first_primitives": ["ask", "show", "get_feedback"],
+    "activation_modes": ["trusted_witness", "solo_now"],
+    "minimum_journey_length": 3
+  }
+}

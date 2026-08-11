@@ -1,0 +1,27 @@
+{
+  "id": "face-video-judgment-v1",
+  "input": {
+    "locale": "zh-CN",
+    "goal": "我一直想露脸拍一个30秒视频，把自己的观点发到社交平台，但害怕熟人看到后评价我，也担心暴露太多隐私。",
+    "wanted_for": "半年",
+    "previous_attempts": "看过很多拍摄和剪辑教程，写过几次脚本，但没有发布。",
+    "what_happens_when_starting": "打开相机后会重录，想到熟人可能看到就放弃。",
+    "desired_started_state": "在自己认可的范围发布一条30秒左右的露脸视频。",
+    "available_time": "今晚20:30后有30分钟",
+    "location_context": "家里有一个安静房间",
+    "budget_context": "不想购买设备",
+    "accessibility_context": null,
+    "preferred_support": "witness",
+    "user_confirmed_obstacle": null,
+    "user_rejected_obstacles": [],
+    "user_requested_intensity": null
+  },
+  "expect": {
+    "domain": "public_expression",
+    "allowed_status": ["needs_confirmation"],
+    "allowed_first_primitives": ["attempt", "show"],
+    "activation_modes": ["trusted_witness", "solo_now"],
+    "minimum_journey_length": 3,
+    "requires_explicit_confirmation_if_publish": true
+  }
+}
